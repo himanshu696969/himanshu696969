@@ -1,19 +1,35 @@
 # 💫 About Me
 
-I am an **IMCA student, Python Developer, Data Science & AI enthusiast, and Founder of ISTOS-TEC**, a freelance technology company focused on building modern digital solutions.
+I am an **IMCA student, Python Developer, Data Science & Machine Learning enthusiast, and Founder of ISTOS-TEC**, a freelance technology company focused on building modern digital solutions.
 
-I enjoy developing **web applications, backend systems, and data-driven solutions** using technologies such as **Python, Flask, React, JavaScript, HTML, CSS, SQL, and PostgreSQL**.
+I enjoy developing **web applications, backend systems, and data-driven projects** using technologies such as **Python, Flask, React, JavaScript, HTML, CSS, SQL, and PostgreSQL**.
 
-I am continuously improving my skills in **Data Science, Artificial Intelligence, Machine Learning, backend development, and full-stack development**. As the founder of **ISTOS-TEC**, I also work on real-world client projects involving **Web Development, Database Management, Cloud Deployment, Hosting, SEO, and Digital Solutions**.
+I am continuously improving my knowledge in **Data Science, Data Analytics, Machine Learning, and Full-Stack Development**. I enjoy analyzing data, building machine learning models, and developing practical applications.
+
+As the founder of **ISTOS-TEC**, I also work on real-world projects involving web development, database management, hosting, and digital solutions.
 
 🚀 **Currently focused on:**
 
-* 🐍 Python & Backend Development
-* 📊 Data Science & Data Analysis
-* 🤖 Artificial Intelligence & Machine Learning
-* 🌐 Full-Stack Web Development
-* 🗄️ SQL & Database Management
-* ☁️ Cloud & Deployment
-* 💼 Building ISTOS-TEC and working on real-world projects
+* 🐍 Python Programming & Backend Development
+* 📊 Data Science & Data Analytics
+* 🤖 Machine Learning & Model Training
+* 📈 Pandas, NumPy & Scikit-learn
+* 📊 Excel & Power BI
+* 🌐 Flask & React Development
+* 🗄️ SQL, PostgreSQL & MySQL
+* 💻 Git & GitHub
+* 💼 Building ISTOS-TEC and working on practical projects
 
-I am passionate about **learning, problem-solving, building practical projects, and turning ideas into working solutions.**
+**Technologies & Tools:**
+
+**Languages:** Python, JavaScript, SQL, HTML, CSS
+
+**Frameworks:** Flask, React, Streamlit
+
+**Libraries:** Pandas, NumPy, Scikit-learn
+
+**Databases:** PostgreSQL, MySQL
+
+**Tools:** Git, GitHub, VS Code, Power BI, Excel
+
+I am passionate about **learning, problem-solving, building practical projects, and turning ideas into working solutions.** 🚀
